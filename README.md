@@ -13,15 +13,21 @@ A collaboration platform where humans and AI agents work side by side — managi
 - **Infrastructure:** Docker / Docker Compose
 - **Task Management:** GitHub Issues & Projects (migrating to built-in later)
 
-## Project Structure
+## Repositories
+
+| Repo | Purpose |
+|------|---------|
+| [control-center](https://github.com/AliceBraAgent/control-center) | Ideas, tasks, docs, spaces, project management (this repo) |
+| [control-center-frontend](https://github.com/AliceBraAgent/control-center-frontend) | React + shadcn/ui + TypeScript |
+| [control-center-backend](https://github.com/AliceBraAgent/control-center-backend) | .NET 8 Web API |
+
+## Project Structure (this repo)
 
 ```
 control-center/
-├── frontend/          # React + shadcn/ui application
-├── backend/           # .NET Web API
-├── docker/            # Dockerfiles & docker-compose
 ├── docs/              # Architecture, concepts, decisions
-└── spaces/            # Space definitions & templates
+├── spaces/            # Space definitions & templates
+└── ideas/             # Idea proposals & refinements
 ```
 
 ## Spaces
